@@ -1,4 +1,4 @@
-# MiniMax H3 Causal Streaming Experiment
+# H3 Full-Duplex Streaming Adaptation
 
 [简体中文](README.zh-CN.md)
 

@@ -1,4 +1,4 @@
-# MiniMax H3 因果分块流式改造实验
+# H3 全双工改造
 
 [English](README.md)
 
