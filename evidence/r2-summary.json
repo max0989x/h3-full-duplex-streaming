@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "name": "controls",
+      "history_immutable": true,
+      "latest_wins": true,
+      "elapsed_seconds": 84.443,
+      "commits": [
+        {
+          "chunk": 0,
+          "version": 1,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 1,
+          "version": 1,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 2,
+          "version": 2,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 3,
+          "version": 2,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 4,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 5,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 6,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 7,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 8,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 9,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 10,
+          "version": 3,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 11,
+          "version": 3,
+          "history_unchanged": true
+        }
+      ]
+    },
+    {
+      "name": "open-text",
+      "history_immutable": true,
+      "latest_wins": true,
+      "elapsed_seconds": 83.78,
+      "commits": [
+        {
+          "chunk": 0,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 1,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 2,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 3,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 4,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 5,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 6,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 7,
+          "version": 0,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 8,
+          "version": 1,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 9,
+          "version": 1,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 10,
+          "version": 1,
+          "history_unchanged": true
+        },
+        {
+          "chunk": 11,
+          "version": 1,
+          "history_unchanged": true
+        }
+      ]
+    }
+  ]
+}

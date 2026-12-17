@@ -1,0 +1,13 @@
+MiniMax H3 Causal Streaming Experiment
+Copyright 2026 Max2026 and contributors
+
+Original online-control, commit, and experiment tooling for MiniMax H3 FL2VA.
+MiniMax H3 source/model: https://github.com/MiniMax-AI/MiniMax-H3
+Causal H3 path: https://github.com/mvp-ai-lab/RAVEN at
+5a71a3cb0588ce2a9696ac23af6c78ac3f9929f3
+Streaming decoder integration:
+https://github.com/YanzuoLu/ComfyUI-MiniMax-H3-RAVEN-Streaming
+
+External runtimes and checkpoints retain the terms of their providers.
+This distribution covers the project-authored runner, protocol tools, and
+documentation. It does not include copies of the external runtimes.
